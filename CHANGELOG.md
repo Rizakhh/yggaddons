@@ -2,6 +2,12 @@
 
 As alterações publicadas do RizakH Addons serão registradas neste arquivo.
 
+## [1.0.44] - 2026-11-29
+
+### Auto Sell
+
+- Ativação protegida por senha; a atualização desliga a opção até ser ativada novamente.
+
 ## [1.0.43] - 2026-11-29
 
 ### Auto Sell
