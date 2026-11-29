@@ -2,6 +2,13 @@
 
 As alterações publicadas do RizakH Addons serão registradas neste arquivo.
 
+## [1.0.42] - 2026-11-29
+
+### Auto Sell
+
+- Nova opção em Caça, desligada por padrão, para usar a Loja de Bolso no atalho 9 e vender itens elegíveis ao atingir 90% de peso.
+- A automação interrompe a sequência diante de uma interação manual, seleção inesperada ou etapa não reconhecida.
+
 ## [1.0.41] - 2026-11-25
 
 ### HP do alvo
