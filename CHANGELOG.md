@@ -2,6 +2,12 @@
 
 As alterações publicadas do RizakH Addons serão registradas neste arquivo.
 
+## [1.0.43] - 2026-11-29
+
+### Auto Sell
+
+- Intervalo mínimo de 100 ms entre as ações, aguardando o jogo apresentar a etapa seguinte.
+
 ## [1.0.42] - 2026-11-29
 
 ### Auto Sell
