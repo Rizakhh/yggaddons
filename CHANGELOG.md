@@ -2,6 +2,15 @@
 
 As alterações publicadas do RizakH Addons serão registradas neste arquivo.
 
+## [1.0.46] - 2026-12-01
+
+### Opção -teste
+
+- Valores de peso mais compactos e intervalos de 200 a 400 ms entre as ações.
+- Pausa o Hunt durante o processo e restaura seu estado anterior; tenta novamente até três vezes em falhas recuperáveis.
+- Após uma venda confirmada, mantém a opção habilitada.
+- A venda automática completa ainda não foi validada: o jogo bloqueou o clique em Vender tudo no teste real.
+
 ## [1.0.45] - 2026-12-01
 
 ### Opção -teste
