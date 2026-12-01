@@ -2,6 +2,14 @@
 
 As alterações publicadas do RizakH Addons serão registradas neste arquivo.
 
+## [1.0.45] - 2026-12-01
+
+### Opção -teste
+
+- Permite iniciar com 50%, 70% ou 90% do peso.
+- Pausa o Autopilot antes da loja e tenta retomá-lo após a venda, quando ele estava ligado.
+- Usa a escolha de venda do próprio jogo e aguarda a redução do peso antes de fechar a loja.
+
 ## [1.0.44] - 2026-11-29
 
 ### Auto Sell
