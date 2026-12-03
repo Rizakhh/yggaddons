@@ -2,6 +2,13 @@
 
 As alterações publicadas do RizakH Addons serão registradas neste arquivo.
 
+## [1.0.47] - 2026-12-03
+
+### Opção -teste
+
+- Intervalos entre ações aumentados para 350 a 600 ms e espera de seleção ampliada para 8 segundos.
+- A venda automática completa continua sem validação: o jogo bloqueou o clique em Vender tudo em teste anterior.
+
 ## [1.0.46] - 2026-12-01
 
 ### Opção -teste
