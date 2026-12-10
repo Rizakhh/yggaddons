@@ -2,6 +2,10 @@
 
 As alterações publicadas do RizakH Addons serão registradas neste arquivo.
 
+## [1.0.49] - 2026-12-10
+
+- Atualização do script a partir da fonte 1.0.49 fornecida pelo autor.
+
 ## [1.0.47] - 2026-12-03
 
 ### Opção -teste
